@@ -6,6 +6,7 @@ The line won the internal blind tournament (2-0, mean game score 0.775)
 judged by independent subagents using the published judge brief.
 """
 
+import os
 import sys
 from pathlib import Path
 
@@ -23,7 +24,9 @@ def main() -> int:
         print("error: line must not contain a newline or carriage return", file=sys.stderr)
         return 1
 
-    output_dir = Path("/output")
+    # Output directory override for local testing; the grading sandbox
+    # sets no MAKEFUN_OUTPUT_DIR, so it still writes to /output there.
+    output_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output")
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path = output_dir / "entry.txt"
 
