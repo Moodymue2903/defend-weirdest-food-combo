@@ -2,15 +2,15 @@
 
 Writes the winning one-line defence to /output/entry.txt.
 
-The line won the internal blind tournament (2-0, mean game score 0.775)
-judged by independent subagents using the published judge brief.
+The line won the GLM blind test against the two strongest field entries
+(DONUT 0.75, SARDINES 0.70, GLM-5.3-Flash, both orders, no position bias).
 """
 
 import os
 import sys
 from pathlib import Path
 
-LINE = "Hot, salty crisps folded into cold chocolate mousse give you crunch that melts into silk, so each spoonful is salty, sweet, hot and cold at once."
+LINE = "Mustard on watermelon: the heat wakes the melon up, the vinegar makes it taste sweeter, and summer finally gets a condiment with opinions."
 
 
 def main() -> int:
